@@ -1,0 +1,2 @@
+<img width="1656" alt="Screenshot 2024-03-23 at 22 23 10" src="https://github.com/erayyym/6Guys/assets/109920860/8e105e77-58d0-467e-9107-e1cb94d2551e">
+Figma Prototype (Limited access): [HERE](https://miro.com/app/board/uXjVKchmOTY=/?share_link_id=607626389164)
